@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Large Image Scroll Animation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* 超大尺寸：1200px × 700px，比之前大非常多 */
+        .large-box {
+            width: 1200px;
+            height: 700px;
+            margin: 20px auto;
+            border: 4px solid #000;
+            
+            background-image: url("https://yqx.grazy.cn/public/uploads/image/course/20201016/18e15b4e4aab78e53f19c3a83f73a8ec.jpg");
+            background-repeat: repeat-x;
+            background-size: auto 100%;
+            
+            animation: scroll 15s linear infinite;
+        }
+
+        @keyframes scroll {
+            0% {
+                background-position: 0 0;
+            }
+            100% {
+                background-position: -1720px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="large-box"></div>
+</body>
+</html>
